@@ -34,7 +34,7 @@ Below you will find a list of projects important to us - which are not ordered b
 
 ### R wrapper
 - Simplifying the statistical analysis over Mantella's problem analysis with R
-- Adding `*.cpp` wrapper to R using Rcpp to directly access (parts) of Mantella's from Matlab
+- Adding `*.cpp` wrapper to R using [Rcpp](http://www.rcpp.org/) to directly access (parts) of Mantella's from Matlab
 
 # Potential mentors
 - Sebastian Niemann <niemann@sra.uni-hannover.de>
