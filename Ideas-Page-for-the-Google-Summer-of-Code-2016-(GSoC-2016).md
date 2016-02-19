@@ -6,8 +6,8 @@ Below you will find a list of projects important to us - which are not ordered b
 
 ## Persistence
 ### Redis
-- Coupling Mantella with a Redis database, supporting cluster-based installations
-- Building a knowledge database over previously solved optimisation problems, from simple solution caching, to clustering pre-calculated problem properties
+- Coupling Mantella with a Redis database using [hiredis](https://github.com/redis/hiredis), supporting cluster-based installations
+- Building a knowledge database over previously solved optimisation problems, from simple solution caching, to cluster pre-calculated problem properties based on the two threshold sequential algorithmic scheme (TTSAS)
 
 ## Optimisation algorithms
 ### Nelder–Mead optimisation algorithm
