@@ -19,7 +19,7 @@ The amount of stars (★) is used as a coarse estimate on how experienced one sh
 
 ### BOBYQA 
 **Language: C++/Fortran**, **Challenge: ★★**
-- Adding the BOBYQA optimisation algorithm, devoleped by  Michael J. D. Powell (and sadly passed away last year :cry:) (see https://en.wikipedia.org/wiki/BOBYQA)
+- Adding the BOBYQA optimisation algorithm, devoleped by Michael J. D. Powell (he sadly passed away last year :cry:) (see https://en.wikipedia.org/wiki/BOBYQA)
 
 ## Problem analysis
 ### Proportionality analysis
@@ -35,15 +35,15 @@ The amount of stars (★) is used as a coarse estimate on how experienced one sh
 - Adding a linear/polynomial periodicity analysis
 
 ## Statistical analysis
-### Matlab/Octave wrapper
+### Matlab/Octave bindings
 **Language: C++/Matlab**, **Challenge: ★**
 - Simplifying the statistical analysis over Mantella's problem analysis with Matlab/Octave
-- Adding `*.mex` wrappers (no `oct-files`) to directly access (parts) of Mantella's from Matlab/Octave
+- Adding `*.mex` bindings (no `oct-files`) to directly access (parts) of Mantella's from Matlab/Octave
 
-### R wrapper
+### R bindings
 **Language: C++/R**, **Challenge: ★**
 - Simplifying the statistical analysis over Mantella's problem analysis with R
-- Adding `*.cpp` wrappers to R using [Rcpp](http://www.rcpp.org/) to directly access (parts) of Mantella's from Matlab
+- Adding `*.cpp` bindings to R using [Rcpp](http://www.rcpp.org/) to directly access (parts) of Mantella's from Matlab
 
 # Potential mentors
 - Sebastian Niemann <niemann@sra.uni-hannover.de>
